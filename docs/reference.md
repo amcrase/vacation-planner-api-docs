@@ -2,9 +2,7 @@
 title: Vacation Planner API Reference
 ---
 
-# Vacation Planner API Reference
-
-Nov 30, 2026 · Technical writer: Aly Crase · SME: Ainsley Elder
+# Vacation Planner API Referencex
 
 ## Overview
 
