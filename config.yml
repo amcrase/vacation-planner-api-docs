@@ -1,0 +1,8 @@
+remote_theme: just-the-docs/just-the-docs
+title: Vacation Planner API Docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
